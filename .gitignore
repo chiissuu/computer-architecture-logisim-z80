@@ -1,0 +1,19 @@
+# Ejecutables y comprimidos
+*.exe
+*.zip
+
+# Salidas generadas por Zeus
+*.tap
+*.tzx
+*.sna
+*.szx
+*.z80
+
+# Copias de seguridad
+*.bak
+*~
+
+# Archivos del sistema
+Thumbs.db
+desktop.ini
+.DS_Store
